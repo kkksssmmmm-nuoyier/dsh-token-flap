@@ -3,6 +3,15 @@
   "version": "1.0.0",
   "description": "在会话页头显示两张机械翻页 token 计数卡片：「本次对话」= 一问一答（当前这一轮的用量，下一轮归零），「全部对话」= 这一页对话的累计用量；都加上生成中的实时估算，数字边生成边逐格滚动，按中文计量单位 万 / 亿 显示。",
   "license": "MIT",
+  "author": "kkssmmmmm",
+  "homepage": "https://github.com/kkksssmmmm-nuoyier/dsh-token-flap#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kkksssmmmm-nuoyier/dsh-token-flap.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kkksssmmmm-nuoyier/dsh-token-flap/issues"
+  },
   "type": "module",
   "keywords": [
     "deepseek",
