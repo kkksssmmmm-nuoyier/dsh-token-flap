@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Token flip counter",
+    "description": "Shows two split-flap token counters in the session header: «this turn» is one question-and-answer round — every model call since you sent the current message, reset when the next question starts — and «this chat» is the whole conversation on the page (the host's token-usage projection, same source as the composer usage pill). Both add a live estimate of the reply being generated, so the digits keep rolling while the model streams; the provider-reported usage replaces it at settlement. Numbers use Chinese magnitude units — plain integers below 10,000, then «xxxx.xx万», «x.xx亿» at 100,000,000 and «x.xx万亿» at 10^12 — never K / M / B; hover for the exact figure and the input / cache read / cache write / output breakdown. Takes effect immediately after installation; switches and copy live at the top of client.js (OPTIONS / TEXT).",
+    "detail": "docs/DETAIL.md"
+  }
+}

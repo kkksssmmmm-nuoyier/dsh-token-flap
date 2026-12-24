@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <clipPath id="tf-digit-tile">
+      <rect x="5" y="9" width="14" height="18" rx="2.5"/>
+    </clipPath>
+    <clipPath id="tf-unit-tile">
+      <rect x="24" y="9" width="8" height="18" rx="2"/>
+    </clipPath>
+    <linearGradient id="tf-unit-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3B7BF0"/>
+      <stop offset="1" stop-color="#2F66DE"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#tf-digit-tile)">
+    <rect x="5" y="9" width="14" height="9" fill="#333943"/>
+    <rect x="5" y="18" width="14" height="9" fill="#242830"/>
+    <path d="M10.6 14.1 L13.9 12.3 H15.3 V23.8 H13.3 V15 L11 16.3 Z" fill="#F4EFE4"/>
+    <rect x="5" y="17.6" width="14" height="0.8" fill="#0C0E12"/>
+    <rect x="5" y="18.4" width="14" height="0.5" fill="#FFFFFF" fill-opacity="0.08"/>
+  </g>
+  <circle cx="21.5" cy="25.4" r="1.1" fill="#8A94A6"/>
+  <g clip-path="url(#tf-unit-tile)">
+    <rect x="24" y="9" width="8" height="9" fill="url(#tf-unit-top)"/>
+    <rect x="24" y="18" width="8" height="9" fill="#2452C4"/>
+    <rect x="24" y="17.6" width="8" height="0.8" fill="#0C1F55" fill-opacity="0.65"/>
+    <rect x="24" y="18.4" width="8" height="0.5" fill="#FFFFFF" fill-opacity="0.12"/>
+  </g>
+</svg>

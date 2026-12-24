@@ -1,0 +1,38 @@
+{
+  "name": "dsh-token-flap",
+  "version": "1.0.0",
+  "description": "在会话页头显示两张机械翻页 token 计数卡片：「本次对话」= 一问一答（当前这一轮的用量，下一轮归零），「全部对话」= 这一页对话的累计用量；都加上生成中的实时估算，数字边生成边逐格滚动，按中文计量单位 万 / 亿 显示。",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "token",
+    "usage",
+    "split-flap",
+    "flip-counter",
+    "翻页",
+    "用量"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "README.md", "LICENSE"],
+  "engines": { "dsh": ">=0.3.0-rc.5 <0.4.0-0" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
